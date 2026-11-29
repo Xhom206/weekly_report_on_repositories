@@ -6,7 +6,7 @@ token = os.environ.get('GITHUB_TOKEN')
 headers = {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"}
 
 repos = requests.get("https://api.github.com/user/repos", headers=headers).json()
-
+print(repos)
 now = datetime.datetime.now(datetime.timezone.utc)
 week_ago = now - datetime.timedelta(days=7)
 fourteen_days_ago = now - datetime.timedelta(days=14)
